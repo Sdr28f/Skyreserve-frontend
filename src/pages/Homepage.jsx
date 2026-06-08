@@ -105,7 +105,7 @@ function Homepage() {
             <input type="date" id="departure" min={today} value={departure} onChange={e => setDeparture(e.target.value)} />          
           </div>
         </div>
-        <button type="button" onClick={handleSearch}   disabled={!from || !destination || !departure} >Search Flights</button>
+        <button type="submit" onClick={handleSearch}   disabled={!from || !destination || !departure} >Search Flights</button>
       </div>
     </div>
   )
